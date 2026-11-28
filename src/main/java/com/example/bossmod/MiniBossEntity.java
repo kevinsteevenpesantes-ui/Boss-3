@@ -58,7 +58,7 @@ public class MiniBossEntity extends WardenEntity {
 		if (pose == EntityPose.SNIFFING) return MiniBossRenderState.POSE_SNIFF;
 		if (pose == EntityPose.EMERGING) return MiniBossRenderState.POSE_EMERGE;
 		if (pose == EntityPose.DIGGING) return MiniBossRenderState.POSE_DIG;
-		if (pose == EntityPose.SONIC_BOOM || miniSonicAnim > 0) return MiniBossRenderState.POSE_SONIC;
+		if (miniSonicAnim > 0) return MiniBossRenderState.POSE_SONIC;
 		return MiniBossRenderState.POSE_STAND;
 	}
 
