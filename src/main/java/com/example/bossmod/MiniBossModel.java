@@ -44,9 +44,10 @@ public class MiniBossModel extends EntityModel<MiniBossRenderState> {
 		rFore = rArm.getChild("right_forearm");
 		lArm = torso.getChild("left_arm");
 		lFore = lArm.getChild("left_forearm");
-		rLeg = rootBone.getChild("right_leg");
+		// CORREGIDO: las piernas cuelgan de la pelvis, no del root
+		rLeg = pelvis.getChild("right_leg");
 		rShin = rLeg.getChild("right_shin");
-		lLeg = rootBone.getChild("left_leg");
+		lLeg = pelvis.getChild("left_leg");
 		lShin = lLeg.getChild("left_shin");
 	}
 
